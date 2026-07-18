@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al Ahmad Online Quran Academy - Learn Quran from Home</title>
+
+<style>
+/* --- CSS STARTS HERE --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f7fff7;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: #075e36;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 5px solid #d4af37;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* HERO SECTION WITH BANNER IMAGE */
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    background: linear-gradient(120deg, #eaffea, #fff8dc);
+    overflow: hidden;
+}
+
+.hero-banner {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    display: block;
+    border-bottom: 5px solid #d4af37;
+}
+
+.hero-text {
+    padding: 40px;
+    text-align: center;
+    max-width: 800px;
+    animation: slide 1.5s;
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: #075e36;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+button {
+    background: #075e36;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s;
+    margin: 5px;
+}
+
+button:hover {
+    background: #d4af37;
+    color: #000;
+    transform: translateY(-2px);
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #075e36;
+    font-size: 32px;
+    margin-bottom: 30px;
+    position: relative;
+    display: inline-block;
+}
+
+section h2:after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #d4af37;
+    margin: 10px auto;
+}
+
+/* ABOUT SECTION WITH DIRECTOR IMAGE */
+.about-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 300px;
+    text-align: left;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.about-img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+    border: 4px solid #d4af37;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.director-info {
+    background: #075e36;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    border-left: 5px solid #d4af37;
+}
+
+.director-info h3 {
+    color: #ffd700;
+    margin-bottom: 5px;
+}
+
+/* COURSES */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    width: 280px;
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    border: 3px solid #075e36;
+    box-shadow: 0 5px 15px #aaa;
+    transition: .5s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px #888;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    color: #075e36;
+    margin: 15px 0 10px;
+    font-size: 20px;
+}
+
+.card p {
+    color: #555;
+    font-size: 14px;
+}
+
+/* FEATURES LIST IN CARDS */
+.features-list {
+    list-style: none;
+    text-align: left;
+    margin-top: 10px;
+}
+
+.features-list li {
+    padding: 5px 0;
+    color: #444;
+    font-size: 14px;
+}
+
+.features-list li:before {
+    content: "★ ";
+    color: #d4af37;
+    font-weight: bold;
+}
+
+/* BLOG */
+.blog {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.blog div {
+    width: 350px;
+    background: white;
+    border: 3px solid #d4af37;
+    padding: 20px;
+    border-radius: 20px;
+    transition: transform 0.3s;
+}
+
+.blog div:hover {
+    transform: scale(1.02);
+}
+
+.blog img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+/* CONTACT */
+.contact-info {
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.contact-info p {
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.whatsapp-btn {
+    background: #25D366;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.whatsapp-btn:hover {
+    background: #128C7E;
+    color: white;
+}
+
+/* LOGIN MODAL */
+#loginBox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, .8);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.login {
+    background: white;
+    padding: 30px;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 20px;
+    border: 5px solid #075e36;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    cursor: pointer;
+    font-size: 28px;
+    color: #075e36;
+    font-weight: bold;
+}
+
+.close-btn:hover {
+    color: #d4af37;
+}
+
+.login h2 {
+    color: #075e36;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.login input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 2px solid #075e36;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.login button {
+    width: 100%;
+    margin: 10px 0;
+}
+
+.divider {
+    margin: 20px 0;
+    border-top: 2px solid #d4af37;
+    position: relative;
+}
+
+.divider:before {
+    content: "OR";
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    padding: 0 10px;
+    color: #075e36;
+    font-weight: bold;
+}
+
+footer {
+    background: #075e36;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-top: 5px solid #d4af37;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+@keyframes slide {
+    from {
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width: 768px) {
+    header h1 {
+        font-size: 22px;
+    }
+    
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 14px;
+    }
+    
+    .hero h2 {
+        font-size: 28px;
+    }
+    
+    .about-container {
+        flex-direction: column;
+    }
+    
+    .about-text {
+        text-align: center;
+    }
+    
+    .card {
+        width: 100%;
+        max-width: 320px;
+    }
+    
+    .blog div {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+/* --- CSS ENDS HERE --- */
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🕌 Al Ahmad Online Quran Academy</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+        <a href="javascript:void(0)" onclick="openLogin()">Login</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION WITH MAIN BANNER IMAGE -->
+<section id="home" class="hero">
+    <!-- Replace src with your main banner image filename -->
+    <img src="WhatsApp Image 2026-07-16 at 6.22.12 PM.jpeg" alt="Al Ahmad Online Quran Academy Banner - Qari Naveed Ahmad" class="hero-banner" onerror="this.style.display='none'">
+    
+    <div class="hero-text">
+        <h2>Learn Quran Online From Qualified Teachers</h2>
+        <p>
+            Welcome to Al Ahmad Online Quran Academy. Start your Quran learning journey with proper Tajweed, 
+            Noorani Qaida, Hifz, and Islamic Studies from the comfort of your home. 
+            Special classes for overseas students with flexible timings.
+        </p>
+        <button onclick="openLogin()">Join Now - Free Trial Class</button>
+        <button onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})" style="background:#d4af37; color:#000;">Contact Us</button>
+    </div>
+</section>
+
+<!-- ABOUT SECTION WITH DIRECTOR INFO -->
+<section id="about">
+    <h2>About Al Ahmad Academy</h2>
+    <div class="about-container">
+        <div class="about-text">
+            <p>
+                <strong>Al Ahmad Online Quran Academy</strong> provides premium online Quran classes
+                for children and adults worldwide. Under the guidance of our Director and Principal 
+                <strong>Qari Naveed Ahmad</strong>, we are dedicated to spreading the knowledge of 
+                the Holy Quran with proper Tajweed and understanding.
+            </p>
+            <p>
+                We offer special courses for overseas students including Quran recitation, 
+                memorization (Hifz), Tajweed rules, Daily Duas, Fiqh-e-Masail, and Prayer with Translation.
+            </p>
+            <div class="director-info">
+                <h3>Director & Principal</h3>
+                <p><strong>Qari Naveed Ahmad</strong><br>
+                Experienced Instructor with years of teaching experience<br>
+                قاری نوید احمد</p>
+            </div>
+        </div>
+        <!-- Replace src with your director photo or vertical banner -->
+        <img src="WhatsApp Image 2026-07-16 at 7.08.17 PM (1).jpeg" alt="Qari Naveed Ahmad - Director" class="about-img" onerror="this.src='https://via.placeholder.com/400x500?text=Qari+Naveed+Ahmad'">
+    </div>
+</section>
+
+<!-- COURSES SECTION -->
+<section id="courses" style="background:#f0f8f0;">
+    <h2>Our Courses</h2>
+    <div class="cards">
+        
+        <div class="card">
+            <img src="WhatsApp Image 2026-07-16 at 7.08.18 PM (1).jpeg" alt="Noorani Qaida" onerror="this.src='https://via.placeholder.com/280x160?text=Noorani+Qaida'">
+            <h3>Noorani Qaida</h3>
+            <p>Basic Arabic learning for beginners to read Quran with correct pronunciation.</p>
+        </div>
+
+        <div class="card">
+            <img src="WhatsApp Image 2026-07-16 at 7.08.18 PM.jpeg" alt="Tajweed" onerror="this.src='https://via.placeholder.com/280x160?text=Tajweed+Course'">
+            <h3>Quran Recitation (Tajweed)</h3>
+            <p>Learn Quran reading with proper Tajweed rules and pronunciation.</p>
+        </div>
+
+        <div class="card">
+            <img src="WhatsApp Image 2026-07-16 at 7.47.09 PM (1).jpeg" alt="Hifz" onerror="this.src='https://via.placeholder.com/280x160?text=Hifz+Program'">
+            <h3>Hifz (Memorization)</h3>
+            <p>Complete Quran memorization program with expert teachers.</p>
+        </div>
+
+        <div class="card">
+            <img src="WhatsApp Image 2026-07-16 at 7.47.09 PM.jpeg" alt="Tafseer" onerror="this.src='https://via.placeholder.com/280x160?text=Tafseer'">
+            <h3>Exegesis (Tafseer)</h3>
+            <p>Understanding the meaning and interpretation of Quranic verses.</p>
+        </div>
+
+        <div class="card">
+            <img src="WhatsApp Image 2026-07-16 at 7.47.10 PM.jpeg" alt="Fiqh" onerror="this.src='https://via.placeholder.com/280x160?text=Fiqh-e-Masail'">
+            <h3>Daily Life Issues (Fiqh)</h3>
+            <p>Islamic jurisprudence for daily life matters and Masail.</p>
+        </div>
+
+        <div class="card">
+            <img src="download.jfif" alt="Duas" onerror="this.src='https://via.placeholder.com/280x160?text=Daily+Duas'">
+            <h3>Daily Duas & Prayer</h3>
+            <p>Learn Masnoon Duas and Prayer (Salah) with translation.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FEATURES SECTION -->
+<section id="features">
+    <h2>Why Choose Us?</h2>
+    <div class="blog">
+        <div>
+            <h3>🌍 For Overseas Students</h3>
+            <p>Specially designed courses for students living abroad with flexible class timings to match your time zone.</p>
+        </div>
+        <div>
+            <h3>👨‍🏫 Experienced Teachers</h3>
+            <p>Learn from qualified instructors including Qari Naveed Ahmad with years of teaching experience.</p>
+        </div>
+        <div>
+            <h3>💻 Modern Teaching Methods</h3>
+            <p>Interactive online classes using latest technology. One-on-one sessions available.</p>
+        </div>
+        <div>
+            <h3>🕐 Flexible Timings</h3>
+            <p>Choose class timings that suit your schedule. Available 24/7 for international students.</p>
+        </div>
+        <div>
+            <h3>🆓 Free Trial Class</h3>
+            <p>Start with a free trial class to experience our teaching methodology before enrolling.</p>
+        </div>
+        <div>
+            <h3>💰 Affordable Fee</h3>
+            <p>Quality education at reasonable rates with special packages for families.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" style="background: linear-gradient(120deg, #eaffea, #fff8dc);">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+        <p><span>📞</span> <strong>WhatsApp/Cell:</strong> +92 309 6995216</p>
+        <p><span>👤</span> <strong>Director:</strong> Qari Naveed Ahmad</p>
+        <p><span>🌐</span> <strong>Website:</strong> www.pakistancentralquran.com</p>
+        <p><span>✉️</span> <strong>Email:</strong> info@alahmadquranacademy.com</p>
+    </div>
+    
+    <p style="margin: 20px 0; font-size: 20px; color: #075e36; font-weight: bold;">
+        Start Your Free Trial Class Today!
+    </p>
+    
+    <a href="https://wa.me/923096995216" target="_blank" class="whatsapp-btn">
+        📱 Contact via WhatsApp
+    </a>
+    <br><br>
+    <button onclick="openLogin()">Register Now</button>
+</section>
+
+<!-- LOGIN POPUP -->
+<div id="loginBox">
+    <div class="login">
+        <span class="close-btn" onclick="closeLogin()">&times;</span>
+        <h2>Student Login</h2>
+        
+        <input type="text" placeholder="Username/Email" id="loginUser">
+        <input type="password" placeholder="Password" id="loginPass">
+        <button onclick="login()">Login</button>
+        
+        <div class="divider"></div>
+        
+        <h3 style="color:#075e36; margin-bottom:15px;">Create Account</h3>
+        <input type="text" placeholder="Full Name">
+        <input type="email" placeholder="Email Address">
+        <input type="tel" placeholder="WhatsApp Number (e.g., +92 309 6995216)">
+        <select style="width:100%; padding:12px; margin:10px 0; border:2px solid #075e36; border-radius:10px;">
+            <option>Select Course</option>
+            <option>Noorani Qaida</option>
+            <option>Quran Recitation with Tajweed</option>
+            <option>Hifz (Memorization)</option>
+            <option>Tafseer</option>
+            <option>Fiqh-e-Masail</option>
+            <option>Daily Duas</option>
+        </select>
+        <button onclick="signup()" style="background:#d4af37; color:black;">Register for Free Trial</button>
+    </div>
+</div>
+
+<footer>
+    <p><strong>Al Ahmad Online Quran Academy</strong></p>
+    <p>Director: Qari Naveed Ahmad | Contact: +92 309 6995216</p>
+    <p>Learn Quran Majeed Online - آن لائن قرآن مجید سیکھیں</p>
+    <p style="margin-top:10px; font-size:14px;">© 2026 Al Ahmad Online Quran Academy. All Rights Reserved.</p>
+</footer>
+
+<script>
+/* --- JAVASCRIPT STARTS HERE --- */
+
+// Function to open login modal
+function openLogin() {
+    document.getElementById("loginBox").style.display = "flex";
+}
+
+// Function to close login modal
+function closeLogin() {
+    document.getElementById("loginBox").style.display = "none";
+}
+
+// Close modal when clicking outside
+document.getElementById("loginBox").addEventListener("click", function(e) {
+    if (e.target === this) {
+        closeLogin();
+    }
+});
+
+// Function to handle login button click
+function login() {
+    let user = document.getElementById("loginUser").value;
+    let pass = document.getElementById("loginPass").value;
+
+    if(user === "" || pass === ""){
+        alert("Please enter both username and password");
+    }
+    else{
+        alert("Login Successful! Welcome to Al Ahmad Quran Academy.\n\nAssalamu Alaikum " + user);
+        closeLogin();
+    }
+}
+
+// Function to handle signup button click
+function signup() {
+    alert("Registration Successful!\n\nThank you for registering. Qari Naveed Ahmad or our team will contact you shortly on WhatsApp (+92 309 6995216) to schedule your free trial class.");
+    closeLogin();
+}
+
+// Smooth scrolling for navigation
+document.querySelectorAll("nav a").forEach(link => {
+    link.addEventListener("click", function (e) {
+        let target = this.getAttribute("href");
+        if (target.startsWith("#")) {
+            e.preventDefault();
+            document.querySelector(target).scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+    });
+});
+
+// Add scroll effect to header
+window.addEventListener("scroll", function() {
+    let header = document.querySelector("header");
+    if (window.scrollY > 100) {
+        header.style.boxShadow = "0 2px 10px rgba(0,0,0,0.3)";
+    } else {
+        header.style.boxShadow = "none";
+    }
+});
+/* --- JAVASCRIPT ENDS HERE --- */
+</script>
+
+</body>
+</html>
